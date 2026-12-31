@@ -4,10 +4,10 @@
 
 <h2>👨‍💻 Projects:</h2> 
 
-  - <b>AI-assisted products</b>
+- <b>AI-assisted products</b>
   - SoundRash: iOS app prototype built with Claude Code and tested on a real iPhone (private repository, demo on request)
-  - Pantomime: party game built with Claude Code, joint project with a friend, improved through playtesting (private repository)
-  - <b>AI-assisted CRM prototype</b>
+- Pantomime: party game built with Claude Code, joint project with a friend, improved through playtesting (private repository)
+- <b>AI-assisted CRM prototype</b>
    - <a href="https://github.com/ElAfsari/b2b-crm-workspace">B2B CRM Workspace</a>
 - <b>Tableau</b>
   - <a href="https://public.tableau.com/app/profile/elham.afsari/viz/HRDashboard_17249242094020/My-First-Tableau-Dashboard">Human Resource Dashboard</a>
