@@ -1,4 +1,4 @@
-<h1 >👋 Hi, I'm Elham! <br/><a href="">🔍 Seeking for a Graduate Research Position</a></h1>
+<h1 >👋 Hi, I'm Elham! <br/><a href="">🔍 Looking for a 6-month Product Internship (Stage) in Paris</a></h1>
 <h2><a href=" ">I love turning user problems and data into simple, useful products</a></h2>
 
 
